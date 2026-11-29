@@ -7,7 +7,12 @@
     "length": 2321730,
     "signature": "q0N3FliamWymvDjdnIb7vC21MzP4EMXAxHJGaLHDxqGrX97FOBjZV7VuHiyzzjf4x5y3C/r7IyFQILqw8bbMBg==",
     "notes": "Fixed: Capture Text (OCR) said \"No text found\" for every selection on macOS 27. It reads the selected text again.",
-    "pubDate": "Sun, 29 Nov 2026 13:40:18 +0000"
+    "pubDate": "Sun, 29 Nov 2026 13:40:18 +0000",
+    "dmg": {
+      "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mysnippingtool-v1.5.2/MySnippingTool-1.5.2.dmg",
+      "length": 3892849,
+      "sha256": "3961c680a83eb3f21745fca570aeb0899e16187ca1e8a96d9350f48deb4aa7b3"
+    }
   },
   {
     "version": "1.5.1",
