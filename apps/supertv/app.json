@@ -1,0 +1,9 @@
+{
+  "name": "SuperTV",
+  "slug": "supertv",
+  "bundleId": "com.fher.supertv",
+  "teamId": "KQMP2NUSS7",
+  "publicEDKey": "igfRYtFHouFwoLKuwEocd3wIi9zQt+sN/L62bgeCJWU=",
+  "minimumSystemVersion": "13.0",
+  "feedUrl": "https://raw.githubusercontent.com/fernandorm/mac-app-updates/main/apps/supertv/appcast.xml"
+}
