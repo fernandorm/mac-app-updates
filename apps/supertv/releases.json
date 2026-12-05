@@ -1,5 +1,15 @@
 [
   {
+    "version": "2.1.0",
+    "shortVersion": "2.1.0",
+    "minimumSystemVersion": "13.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/supertv-v2.1.0/SuperTV-2.1.0.zip",
+    "length": 1988699,
+    "signature": "HGd251JjMC7GWX6IET1QG7617tJYnW9tErZf3vjBGDVcvN4lCFQQcf3id4Hk6WBAaL4AX6Jlzp5lRfxPNcowBg==",
+    "notes": "Much more resilient playback when the signal drops: Super TV now waits for your internet to come back and resumes on its own, recovers short stalls without restarting, lowers the picture quality on weak connections instead of freezing, and tries up to 12 times before giving up.",
+    "pubDate": "Sat, 05 Dec 2026 21:48:28 +0000"
+  },
+  {
     "version": "2.0.0",
     "shortVersion": "2.0.0",
     "minimumSystemVersion": "13.0",
