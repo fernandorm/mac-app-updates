@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.10.0",
+    "shortVersion": "1.10.0",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.10.0/ClipMaker-1.10.0.zip",
+    "length": 6027945,
+    "signature": "xvCkh4FO5n/h1/4txmK8L6yRq0+b8r65k4Q6cx+nBIgQNPtjKOsHTnLnSksfa+eh9wv2VOM+sXQcukLeiUM0Aw==",
+    "notes": "Framing panel: new \"Same as previous\" and \"Same as next\" buttons put the current shot's frame in exactly the same position as the shot before or after it, so cuts don't jump.",
+    "pubDate": "Wed, 09 Dec 2026 04:28:24 +0000"
+  },
+  {
     "version": "1.9.1",
     "shortVersion": "1.9.1",
     "minimumSystemVersion": "26.0",

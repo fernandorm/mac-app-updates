@@ -3,6 +3,15 @@
   <channel>
     <title>ClipMaker</title>
     <item>
+      <title>ClipMaker 1.10.0</title>
+      <pubDate>Wed, 09 Dec 2026 04:28:24 +0000</pubDate>
+      <sparkle:version>1.10.0</sparkle:version>
+      <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Framing panel: new "Same as previous" and "Same as next" buttons put the current shot's frame in exactly the same position as the shot before or after it, so cuts don't jump.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.10.0/ClipMaker-1.10.0.zip" length="6027945" type="application/octet-stream" sparkle:edSignature="xvCkh4FO5n/h1/4txmK8L6yRq0+b8r65k4Q6cx+nBIgQNPtjKOsHTnLnSksfa+eh9wv2VOM+sXQcukLeiUM0Aw=="/>
+    </item>
+    <item>
       <title>ClipMaker 1.9.1</title>
       <pubDate>Sat, 28 Nov 2026 10:56:25 +0000</pubDate>
       <sparkle:version>1.9.1</sparkle:version>
