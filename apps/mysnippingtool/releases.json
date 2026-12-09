@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.5.3",
+    "shortVersion": "1.5.3",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mysnippingtool-v1.5.3/MySnippingTool-1.5.3.zip",
+    "length": 2328872,
+    "signature": "SjHUHMUuUxJIeeTm+DewD5OWgfrgYL/xAriRnMZ5Cr5SAva9Zlqye/qRamzrbD6MYm0CYvduqx8G5nHVEVzBBQ==",
+    "notes": "Capture Text (OCR) works again on macOS 27: when text recognition fails inside the app, MySnippingTool now reads the selection in a separate process instead of returning nothing. The first read after a system update can take up to a minute while macOS prepares the text model.",
+    "pubDate": "Wed, 09 Dec 2026 04:07:10 +0000"
+  },
+  {
     "version": "1.5.2",
     "shortVersion": "1.5.2",
     "minimumSystemVersion": "14.0",
