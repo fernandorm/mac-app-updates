@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.5.0",
+    "shortVersion": "1.5.0",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.5.0/ReCast-1.5.0.zip",
+    "length": 4124084,
+    "signature": "b1KGMXsaDC1fX6Ysoh4YjxC6iZFrp6Rj7uflXDfnmWqMZY/G0nHxwgoHrlUhNKix/XudIa4TGBfF4uERcvDLDQ==",
+    "notes": "Auto Live can now keep your waiting screen and music on over the novela's opening titles, until the episode starts. A new switch, \"Broadcast the opening titles\", turns this off, and it is off by default, so the opening titles go out as usual right after the countdown. The time in the Facebook premiere announcement is now always Cuban time.",
+    "pubDate": "Sat, 12 Dec 2026 11:57:49 +0000"
+  },
+  {
     "version": "1.4.1",
     "shortVersion": "1.4.1",
     "minimumSystemVersion": "14.0",

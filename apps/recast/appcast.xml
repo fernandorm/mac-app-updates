@@ -3,6 +3,15 @@
   <channel>
     <title>ReCast</title>
     <item>
+      <title>ReCast 1.5.0</title>
+      <pubDate>Sat, 12 Dec 2026 11:57:49 +0000</pubDate>
+      <sparkle:version>1.5.0</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Auto Live can now keep your waiting screen and music on over the novela's opening titles, until the episode starts. A new switch, "Broadcast the opening titles", turns this off, and it is off by default, so the opening titles go out as usual right after the countdown. The time in the Facebook premiere announcement is now always Cuban time.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.5.0/ReCast-1.5.0.zip" length="4124084" type="application/octet-stream" sparkle:edSignature="b1KGMXsaDC1fX6Ysoh4YjxC6iZFrp6Rj7uflXDfnmWqMZY/G0nHxwgoHrlUhNKix/XudIa4TGBfF4uERcvDLDQ=="/>
+    </item>
+    <item>
       <title>ReCast 1.4.1</title>
       <pubDate>Tue, 10 Nov 2026 01:59:49 +0000</pubDate>
       <sparkle:version>1.4.1</sparkle:version>
