@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.6.0",
+    "shortVersion": "1.6.0",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.6.0/ReCast-1.6.0.zip",
+    "length": 4228895,
+    "signature": "6q0mQg+I4OJy4VE8O94EoPTPYYuS8/NY9FanbAm1NF5TCwH4lbz9I3QS2Bs4RzCfZzmZhjIU+gsDCkfWPI1RDw==",
+    "notes": "Comment replies are now more personal. They can greet each viewer by name, say amiga or amigo based on the first name (left out when unsure), and add the flag of the place the viewer mentions. To get names, add your comment-names service address and read key in Auto Live › Comments; without them, replies simply go out without the name.",
+    "pubDate": "Sat, 12 Dec 2026 14:39:39 +0000"
+  },
+  {
     "version": "1.5.0",
     "shortVersion": "1.5.0",
     "minimumSystemVersion": "14.0",
