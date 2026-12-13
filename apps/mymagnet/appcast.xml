@@ -3,6 +3,15 @@
   <channel>
     <title>MyMagnet</title>
     <item>
+      <title>MyMagnet 1.0.1</title>
+      <pubDate>Sun, 13 Dec 2026 19:49:34 +0000</pubDate>
+      <sparkle:version>1.0.1</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The menu bar menu now shows a small drawing of each window position next to its command.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/mymagnet-v1.0.1/MyMagnet-1.0.1.zip" length="2085080" type="application/octet-stream" sparkle:edSignature="qKqFCXWhEztpIu5AwvJi9t5x43r92bkwz+y30UAtWubXBJwGwL8qYZzzs47p6cb2qC5g8GZmmFo6DVV2D8NFAA=="/>
+    </item>
+    <item>
       <title>MyMagnet 1.0.0</title>
       <pubDate>Sun, 13 Dec 2026 19:32:48 +0000</pubDate>
       <sparkle:version>1.0.0</sparkle:version>
