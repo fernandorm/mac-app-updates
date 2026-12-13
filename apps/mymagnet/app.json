@@ -1,0 +1,9 @@
+{
+  "name": "MyMagnet",
+  "slug": "mymagnet",
+  "bundleId": "com.trinitycommerce.mymagnet",
+  "teamId": "KQMP2NUSS7",
+  "publicEDKey": "BJGdqmZr/VsJ6jj4cxsCQ2QgPtutvgEwTlRzOpIQCbY=",
+  "minimumSystemVersion": "14.0",
+  "feedUrl": "https://raw.githubusercontent.com/fernandorm/mac-app-updates/main/apps/mymagnet/appcast.xml"
+}

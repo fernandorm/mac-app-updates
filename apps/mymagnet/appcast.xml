@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>MyMagnet</title>
+    <item>
+      <title>MyMagnet 1.0.0</title>
+      <pubDate>Sun, 13 Dec 2026 19:32:48 +0000</pubDate>
+      <sparkle:version>1.0.0</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First release of MyMagnet: snap windows by dragging them to screen edges and corners, with keyboard shortcuts, from the green button menu or from the menu bar. Edit commands on a grid, ignore apps, sync settings with iCloud Drive and open at login.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/mymagnet-v1.0.0/MyMagnet-1.0.0.zip" length="2075543" type="application/octet-stream" sparkle:edSignature="p+QUYWtpSK0KfTrKDKRfw8hx3anEelVUYCK00oA+zuRf/RBtSKh+fQQmv87AiTZUGEayMXzH29QWtNiFjugcBA=="/>
+    </item>
+  </channel>
+</rss>
