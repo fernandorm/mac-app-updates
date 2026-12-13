@@ -7,7 +7,12 @@
     "length": 2365193,
     "signature": "ARwOW1YFbA3I3aFHSmcyZF+sS2C2yM+9dt74zHsyolFLsEsHYwAPlFHWpaJQ3W4K8UdlSwFWifAn+JDIgEVGBQ==",
     "notes": "You can now save your edits: Edit and Paste and Text in Image have a Save button (⌘S) that keeps the edited text in MyPaste.",
-    "pubDate": "Sun, 13 Dec 2026 15:01:08 +0000"
+    "pubDate": "Sun, 13 Dec 2026 15:01:08 +0000",
+    "dmg": {
+      "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mypaste-v1.5.0/MyPaste-1.5.0.dmg",
+      "length": 3755831,
+      "sha256": "a0b33f97894b6b6bfd6c8ddfde64e83295be3677c7130dc3dd07f45997fb9e83"
+    }
   },
   {
     "version": "1.4.1",
