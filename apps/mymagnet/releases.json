@@ -7,6 +7,11 @@
     "length": 2075543,
     "signature": "p+QUYWtpSK0KfTrKDKRfw8hx3anEelVUYCK00oA+zuRf/RBtSKh+fQQmv87AiTZUGEayMXzH29QWtNiFjugcBA==",
     "notes": "First release of MyMagnet: snap windows by dragging them to screen edges and corners, with keyboard shortcuts, from the green button menu or from the menu bar. Edit commands on a grid, ignore apps, sync settings with iCloud Drive and open at login.",
-    "pubDate": "Sun, 13 Dec 2026 19:32:48 +0000"
+    "pubDate": "Sun, 13 Dec 2026 19:32:48 +0000",
+    "dmg": {
+      "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mymagnet-v1.0.0/MyMagnet-1.0.0.dmg",
+      "length": 3429720,
+      "sha256": "acdd5e3338ac82a96e4932d9b29c49362df2e011add6274ab7c48ecfffc8d850"
+    }
   }
 ]
