@@ -7,7 +7,12 @@
     "length": 2339882,
     "signature": "2xTUIySyq/EE7qlyzpaIXmKCFL65FgV5wHcCH88qF9EcD9sHVjMN+5EDzBt2O+9XClevh6bXVrrFHAQ7xSXmDQ==",
     "notes": "Scrolling capture now keeps going all the way to the end of the page, even on a first visit when images load while you scroll; before, it could stop growing partway down. Capture Full Page now finds the page in Brave and Chrome, and shows \"Finding the page…\" while it looks.",
-    "pubDate": "Mon, 14 Dec 2026 16:59:49 +0000"
+    "pubDate": "Mon, 14 Dec 2026 16:59:49 +0000",
+    "dmg": {
+      "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mysnippingtool-v1.6.1/MySnippingTool-1.6.1.dmg",
+      "length": 3911902,
+      "sha256": "683088fe71c53bcab663b350095e5b3c4f28c9ada9c07a9642e42802d77828d3"
+    }
   },
   {
     "version": "1.6.0",
