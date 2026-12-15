@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.6.1",
+    "shortVersion": "1.6.1",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.6.1/ReCast-1.6.1.zip",
+    "length": 4236800,
+    "signature": "H2MgbqisxMj/m6xLQH6g5QAkmebv8PPJd6qsPmP3QSftx2S8b/fSSogl+9ciFoowakXuR08rLQmOEnuNijj8BQ==",
+    "notes": "Comment replies keep up on busy lives: when several answers are waiting, they go out every 12 seconds instead of every 30. When the live ends, the answers still waiting keep going out for up to 15 more minutes, so viewers who commented near the end still get a reply.",
+    "pubDate": "Tue, 15 Dec 2026 18:37:00 +0000"
+  },
+  {
     "version": "1.6.0",
     "shortVersion": "1.6.0",
     "minimumSystemVersion": "14.0",
