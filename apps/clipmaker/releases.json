@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.11.0",
+    "shortVersion": "1.11.0",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.11.0/ClipMaker-1.11.0.zip",
+    "length": 6209379,
+    "signature": "WybySJ+jeTg4TGxtz1/wQu65s2El/OM4rIBvRm/rS9hocYpObKWK806LJQy2i9EFaN+jL6/FlDQG+I2htEExBw==",
+    "notes": "New Posts tab: ChatGPT writes Facebook text posts from each interview's transcript — catchy headline, the story in short lines, quotes, a question and hashtags — ready to copy. Uses the new ClipMaker ChatGPT extension for Chrome (Show extension in Finder, then Load unpacked in chrome://extensions) and your ChatGPT account; the transcript is sent to ChatGPT. Can be turned off in Settings.",
+    "pubDate": "Thu, 17 Dec 2026 04:40:27 +0000"
+  },
+  {
     "version": "1.10.0",
     "shortVersion": "1.10.0",
     "minimumSystemVersion": "26.0",
