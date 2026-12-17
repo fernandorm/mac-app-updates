@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.11.1",
+    "shortVersion": "1.11.1",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.11.1/ClipMaker-1.11.1.zip",
+    "length": 6210481,
+    "signature": "fzVjU1HptJ+PmeheFFIlPXprePqJS2M6NnmGFYA4GUUwaYppRwOYj7ItVVDQJpGgAKxSdvbxWESNYUhjw22IBg==",
+    "notes": "Facebook posts work again: the ClipMaker ChatGPT extension now finds ChatGPT's answer in its new page layout instead of timing out. Reload the extension in chrome://extensions after updating.",
+    "pubDate": "Thu, 17 Dec 2026 05:42:15 +0000"
+  },
+  {
     "version": "1.11.0",
     "shortVersion": "1.11.0",
     "minimumSystemVersion": "26.0",
