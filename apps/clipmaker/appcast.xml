@@ -3,6 +3,15 @@
   <channel>
     <title>ClipMaker</title>
     <item>
+      <title>ClipMaker 1.12.0</title>
+      <pubDate>Sat, 19 Dec 2026 13:31:16 +0000</pubDate>
+      <sparkle:version>1.12.0</sparkle:version>
+      <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Right-click a video in Media (or its link) and choose Open with Movist to watch it in full in Movist, when Movist is installed.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.12.0/ClipMaker-1.12.0.zip" length="6212729" type="application/octet-stream" sparkle:edSignature="pE9l87OdLLRlSAWu8LfIaYjnRfPj4LZ/8kD0lhuEUJBYmelalcBxv+yEkeqPUUKrgRcop+xmhpOuC3s44ZdBBw=="/>
+    </item>
+    <item>
       <title>ClipMaker 1.11.1</title>
       <pubDate>Thu, 17 Dec 2026 05:42:15 +0000</pubDate>
       <sparkle:version>1.11.1</sparkle:version>
