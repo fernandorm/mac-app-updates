@@ -3,6 +3,15 @@
   <channel>
     <title>ClipMaker</title>
     <item>
+      <title>ClipMaker 1.12.1</title>
+      <pubDate>Sat, 19 Dec 2026 15:02:05 +0000</pubDate>
+      <sparkle:version>1.12.1</sparkle:version>
+      <sparkle:shortVersionString>1.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Facebook posts written by ChatGPT now use more emojis: in the headline, through the story, before quotes, on the credit line and on the closing question.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.12.1/ClipMaker-1.12.1.zip" length="6214637" type="application/octet-stream" sparkle:edSignature="JLirG38ShtDIA9lyiw1XUE/bkA0Mre4OngzjiHC2Bp5UI4vYZKw4Jv7FBC3z6CHdFKcwksik9L6idJ9YQgdTBg=="/>
+    </item>
+    <item>
       <title>ClipMaker 1.12.0</title>
       <pubDate>Sat, 19 Dec 2026 13:31:16 +0000</pubDate>
       <sparkle:version>1.12.0</sparkle:version>

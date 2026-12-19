@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.12.1",
+    "shortVersion": "1.12.1",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.12.1/ClipMaker-1.12.1.zip",
+    "length": 6214637,
+    "signature": "JLirG38ShtDIA9lyiw1XUE/bkA0Mre4OngzjiHC2Bp5UI4vYZKw4Jv7FBC3z6CHdFKcwksik9L6idJ9YQgdTBg==",
+    "notes": "Facebook posts written by ChatGPT now use more emojis: in the headline, through the story, before quotes, on the credit line and on the closing question.",
+    "pubDate": "Sat, 19 Dec 2026 15:02:05 +0000"
+  },
+  {
     "version": "1.12.0",
     "shortVersion": "1.12.0",
     "minimumSystemVersion": "26.0",
