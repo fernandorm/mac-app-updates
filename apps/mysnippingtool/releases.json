@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.6.2",
+    "shortVersion": "1.6.2",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mysnippingtool-v1.6.2/MySnippingTool-1.6.2.zip",
+    "length": 2347038,
+    "signature": "M4dFgvE4QP+3CvDwmuLEmzguUCA1kQS0y45augL/TTNVlupACd96X8GubMZ4dkE8UEsZnUReyTKGJpR50dTvAA==",
+    "notes": "Scrolling capture and Capture Full Page now reach the end of long pages with many photos. Before, they could stop about a third of the way down when a large image loaded while the page scrolled.",
+    "pubDate": "Tue, 22 Dec 2026 00:23:42 +0000"
+  },
+  {
     "version": "1.6.1",
     "shortVersion": "1.6.1",
     "minimumSystemVersion": "14.0",
