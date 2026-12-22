@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.7.0",
+    "shortVersion": "1.7.0",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.7.0/ReCast-1.7.0.zip",
+    "length": 4287526,
+    "signature": "HYnQHhB84BwQ/rkO2SyQjF6SJfBlgluakxrr/UmItX6ZaVrETWvWBB+YlzlMGqqlpZ58OoVwm637BknJMNEOAQ==",
+    "notes": "New scrolling ticker: a bar across the bottom of the video with a message moving right to left. It slides in, stays on screen for a while, flashes and drops out, then comes back later with the next of up to three messages. Set the messages, speed and timing in Overlays, and turn it on or off during the live with the TICKER button or Option-Command-3. The logo and lower third move up above it.",
+    "pubDate": "Tue, 22 Dec 2026 16:09:45 +0000"
+  },
+  {
     "version": "1.6.1",
     "shortVersion": "1.6.1",
     "minimumSystemVersion": "14.0",
