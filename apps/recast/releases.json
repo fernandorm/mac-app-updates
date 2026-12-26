@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.8.0",
+    "shortVersion": "1.8.0",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.8.0/ReCast-1.8.0.zip",
+    "length": 4297562,
+    "signature": "L0c6dGg/vyLRGrB3SctPdtuq4ElzPgpz0aBTQSe7+tRkmHzCPS39cZixi6HH1zNStNs4arfYC+uOBuhYi6a1CQ==",
+    "notes": "The live picture no longer freezes when another window covers the player: it runs in its own browser that keeps drawing behind other windows, and if the picture ever stops while the sound continues, ReCast brings the player back to the front by itself. The Comment Assistant now keeps answering comments on the replay for 2 hours after the live ends, also answers comments Facebook shows late, and recognizes more places (Suriname, Gtmo, Santiago de las Vegas).",
+    "pubDate": "Sat, 26 Dec 2026 04:59:08 +0000"
+  },
+  {
     "version": "1.7.0",
     "shortVersion": "1.7.0",
     "minimumSystemVersion": "14.0",
