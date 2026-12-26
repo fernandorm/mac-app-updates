@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.0",
+    "shortVersion": "1.13.0",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.13.0/ClipMaker-1.13.0.zip",
+    "length": 6228096,
+    "signature": "I1YgUTJ0rBEXRKDNbdUq7XjuEnSgsBPNoiJ9PZvCan0QiwcbFg1VqYI9HoDkccGx7CT522gHgei8MTQ2eLOqAA==",
+    "notes": "YouTube downloads keep working: ClipMaker now updates yt-dlp by itself every day at 4 AM (and when you open it, if a day has passed). If YouTube still refuses a download (error 403), ClipMaker updates yt-dlp and retries automatically.",
+    "pubDate": "Sat, 26 Dec 2026 13:24:26 +0000"
+  },
+  {
     "version": "1.12.1",
     "shortVersion": "1.12.1",
     "minimumSystemVersion": "26.0",

@@ -3,6 +3,15 @@
   <channel>
     <title>ClipMaker</title>
     <item>
+      <title>ClipMaker 1.13.0</title>
+      <pubDate>Sat, 26 Dec 2026 13:24:26 +0000</pubDate>
+      <sparkle:version>1.13.0</sparkle:version>
+      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>YouTube downloads keep working: ClipMaker now updates yt-dlp by itself every day at 4 AM (and when you open it, if a day has passed). If YouTube still refuses a download (error 403), ClipMaker updates yt-dlp and retries automatically.</p>]]></description>
+      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.13.0/ClipMaker-1.13.0.zip" length="6228096" type="application/octet-stream" sparkle:edSignature="I1YgUTJ0rBEXRKDNbdUq7XjuEnSgsBPNoiJ9PZvCan0QiwcbFg1VqYI9HoDkccGx7CT522gHgei8MTQ2eLOqAA=="/>
+    </item>
+    <item>
       <title>ClipMaker 1.12.1</title>
       <pubDate>Sat, 19 Dec 2026 15:02:05 +0000</pubDate>
       <sparkle:version>1.12.1</sparkle:version>
@@ -172,15 +181,6 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The update window is now always in English.</p>]]></description>
       <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.1.1/ClipMaker-1.1.1.zip" length="5886183" type="application/octet-stream" sparkle:edSignature="rRPhpHpjFiu4nEpZDFLrNogPVR5kh3ab5qMsR9ZvV1giScpSexkh5VvxH+zN+9WdPkkpycXccQCgkLj5i8UvAw=="/>
-    </item>
-    <item>
-      <title>ClipMaker 1.1.0</title>
-      <pubDate>Sun, 01 Nov 2026 19:34:59 +0000</pubDate>
-      <sparkle:version>1.1.0</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>First version with automatic updates (Sparkle). New identifier com.trinitycommerce.clipmaker; your preferences carry over automatically.</p>]]></description>
-      <enclosure url="https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.1.0/ClipMaker-1.1.0.zip" length="6001239" type="application/octet-stream" sparkle:edSignature="vmShozGGwJa/gYAoDV9KNKtPsWVRa8Ys6v1CgM78lziH2ugrghPh2mCvwxui4pxhqSpByHGLnoXtrzMjwRFwDQ=="/>
     </item>
   </channel>
 </rss>
