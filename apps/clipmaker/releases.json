@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.1",
+    "shortVersion": "1.13.1",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.13.1/ClipMaker-1.13.1.zip",
+    "length": 6228632,
+    "signature": "UMr3TN/IvAWt3Ogrb+9kc0I27YfJZk+noCrtxEbD7bE1xiPsqkCsQfUoxs9NJw2ozVMQ3TeEud4UImYxzlpEAw==",
+    "notes": "High-quality separation (Demucs) can be installed again with current Homebrew Python (3.15 and later); before, it asked for Python 3.10–3.13.",
+    "pubDate": "Sat, 26 Dec 2026 15:40:33 +0000"
+  },
+  {
     "version": "1.13.0",
     "shortVersion": "1.13.0",
     "minimumSystemVersion": "26.0",
