@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.8.1",
+    "shortVersion": "1.8.1",
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/recast-v1.8.1/ReCast-1.8.1.zip",
+    "length": 4297484,
+    "signature": "FptXk6QzCW2Ws25iUlh2/qfxwbaHeP9Rt28PhGvv5zglUYs484tNHO0JOWAP8iLYQy+uKGysPtGpeiz+NpP3Bg==",
+    "notes": "The scrolling ticker bar at the bottom of the stream is larger, with bigger bold text that is easier to read.",
+    "pubDate": "Sat, 26 Dec 2026 05:06:53 +0000"
+  },
+  {
     "version": "1.8.0",
     "shortVersion": "1.8.0",
     "minimumSystemVersion": "14.0",
