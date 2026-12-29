@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.2",
+    "shortVersion": "1.13.2",
+    "minimumSystemVersion": "26.0",
+    "url": "https://github.com/fernandorm/mac-app-updates/releases/download/clipmaker-v1.13.2/ClipMaker-1.13.2.zip",
+    "length": 6239664,
+    "signature": "KaHokoIQjA7KOfWmTLq7xq7HAg/rRg/lbal8o4tshyulZI6JZc5lzpZ6IJcqMyXz1OqMWRqtzLjDX737kSFeDg==",
+    "notes": "Fixed the top of the sidebar: the first rows are no longer faded under the window buttons and the sidebar toggle.",
+    "pubDate": "Tue, 29 Dec 2026 04:43:16 +0000"
+  },
+  {
     "version": "1.13.1",
     "shortVersion": "1.13.1",
     "minimumSystemVersion": "26.0",
