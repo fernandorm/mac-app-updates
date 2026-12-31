@@ -7,7 +7,12 @@
     "length": 2347320,
     "signature": "I85+nwjtQr4xkX5wNKjb53hUDkgGuNjUYQsPq2vW3J4p0hiRkwTWVvNRVcCiGkqOPCo8StTlFmekrDtOaNgVDQ==",
     "notes": "Capture Full Page: very tall pages now open at a readable size, fitted to the window width, instead of shrinking to a tiny strip. Zoomed-out captures also look sharper.",
-    "pubDate": "Thu, 31 Dec 2026 19:02:27 +0000"
+    "pubDate": "Thu, 31 Dec 2026 19:02:27 +0000",
+    "dmg": {
+      "url": "https://github.com/fernandorm/mac-app-updates/releases/download/mysnippingtool-v1.6.3/MySnippingTool-1.6.3.dmg",
+      "length": 3921698,
+      "sha256": "488dee303858173fadd1c6e8ae2c022ac67ef5d0729b1e3b528c7cbf37bb6403"
+    }
   },
   {
     "version": "1.6.2",
